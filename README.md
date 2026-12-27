@@ -21,7 +21,7 @@
 
 ## About
 
-CatCut is a free, local-first video editor for Windows. It brings together everything most edits need in one desktop app: multi-track cutting, effects and transitions, auto-captions, AI voices, voice cloning, and footage finding — with **no watermark**, **no paywall**, and **no forced cloud upload**.
+CatCut is a free, local-first video editor for Windows. It brings together everything most edits need in one desktop app: multi-track cutting, pro color grading, effects and transitions, auto-captions, AI voices, voice cloning, and footage finding — with **no watermark**, **no paywall**, and **no forced cloud upload**.
 
 Everything runs directly on your PC. Install it, drop in your clips, and start editing right away. Offline AI models download once from Settings and work without an internet connection after that. You can use CatCut without signing in; optional account support is built for upcoming personal **Google Drive** cloud sync.
 
@@ -30,22 +30,23 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 ## Highlights
 
 - 🚫 **No watermarks. No ads.** Free to use with clean exports.
-- 🔒 **100% local.** Projects, media, and offline AI models stay right on your disk.
-- 🛟 **Runs from 4 GB RAM.** Built for everyday laptops without a dedicated GPU, with built-in Proxy mode (for both 4K videos & 4K/8K/16K images) and Intel / NVIDIA / AMD hardware acceleration.
-- ✂️ **Multi-track & Multi-Timeline.** Cut, trim, group, and layer video, images, audio, and text smoothly at 120 FPS — with multiple timeline tabs in one project. What you preview is what you export.
-- ✨ **700+ effects, filters, and transitions.** Video effects, color filters, transitions, stickers, and sound effects — all previewed live before you pick.
-- 🌀 **In, Out & Combo animations.** For video clips, images, titles, and stickers — preview every animation right on its card.
-- 🎞️ **Keyframes.** Animate position, scale, rotation, opacity, and volume smoothly over time.
-- 🎭 **Masks, Color & Blend modes.** Shape masks, detailed color adjustments, crop, flip, and multi-layer blend modes.
-- 🏃 **Speed, Reverse & Freeze frames.** Adjust playback speed, reverse clips, and freeze any moment in one click.
-- 📝 **Titles & text effects.** 100+ text styles, outlines, shadows, backgrounds, text animations, and full Vietnamese & English font support.
-- 🗣️ **Text-to-Speech.** 3,600+ AI voices in English, Vietnamese, Chinese, and many other languages — both online and offline.
-- 🎙️ **Voice cloning.** Clone any voice locally from a short audio sample, with built-in noise cleanup and automatic transcription.
-- 💬 **Auto-captions.** Generate word-synced captions offline right on your PC with GPU acceleration, animated styles, and `.srt` / `.txt` export.
+- 🔒 **100% local & disk-friendly.** Projects, media, and offline AI models stay right on your PC, with automatic cache cleanup to keep your drive tidy.
+- 🛟 **Runs from 4 GB RAM.** Built for everyday laptops without a dedicated GPU, with one-click Proxy mode (for 4K videos and high-res images) and hardware acceleration on Intel / NVIDIA / AMD.
+- ✂️ **Multi-track, Multi-Timeline & Compound Clips.** Cut, trim, use **Select (`A`)**, **Split (`B`)**, **Select Left / Right (`[` / `]`)**, hold **`Ctrl + Drag`** to duplicate clips instantly, toggle **Main Track Magnet**, **Auto Snapping**, **Clip Linking** & **Preview Axis**, group tracks into **Compound Clips**, customize and save **drag-resizable layouts per project**, and mark any **In / Out range (`I`/`O`)** — with multiple timeline tabs in one project.
+- 🎤 **Vocal Isolation & Audio Enhancement.** Separate **Vocals** and **Background Music** directly on the timeline (with an option to keep the remaining track), plus one-click **Noise Reduction** and **Loudness Normalization**.
+- 🎨 **Pro Color Grading & Color Masks.** Full **HSL** with live color eyedropper, **RGB/R/G/B Curves**, **Primary & Log Color Wheels**, **Color Adjustment Masks**, and multi-layer blend modes.
+- ✨ **Skin Smoothing & 700+ Effects.** Real-time **Skin Smoothing** right in the Video panel, plus 700+ video effects, color filters, transitions, stickers, transparent `.webm` overlays, and sound effects.
+- 🌀 **In, Out & Combo Animations.** Smooth animations for videos, Compound Clips, images, titles, and stickers — hover any card to preview immediately.
+- 🎞️ **Keyframes.** Animate position, scale, rotation, opacity, color, and volume smoothly over time across videos, images, and text.
+- 🏃 **Speed, Reverse & Freeze Frames.** Adjust playback speed, reverse clips, and freeze any moment in one click.
+- 📝 **Titles, Live Windows Fonts & Text Effects.** 100+ text styles, outlines, shadows, backgrounds, text animations, automatic **Windows System Fonts** detection (picks up newly installed fonts right away without restarting), and full Vietnamese & English font support.
+- 🗣️ **Text-to-Speech.** 3,600+ AI voices in Vietnamese, English, Chinese, and many other languages — both online and offline, with new voices delivered automatically.
+- 🎙️ **Voice Cloning.** Clone any voice locally from a short audio sample or live mic recording, with built-in noise cleanup and automatic transcription.
+- 💬 **Auto-Captions.** Generate word-synced captions offline right on your PC, with animated styles and `.srt` / `.txt` export.
 - 🔍 **Footage Finder.** Spot the most-replayed moments, batch-cut only the clips you need without downloading the full video, and send them straight into your project.
-- 📤 **Export up to 4K 60fps.** Hardware-accelerated rendering (`MP4`, `MOV`, `WebM` with custom bitrate support) for fast, sharp exports, plus full-resolution still-frame capture.
-- 🔄 **Silent 1-click OTA updates.** Updates detect and apply seamlessly in-app without re-running an installer.
-- 🌐 **Multi-language.** English & Vietnamese ready out of the box, switchable anytime in Settings — more languages coming soon.
+- 📤 **Fast, Crisp Exports (up to 4K 60fps).** Hardware-accelerated `MP4`, `MOV`, and `WebM` exports with custom quality settings and full-resolution still-frame capture.
+- 🔄 **Silent 1-Click In-App Updates.** Updates detect and apply automatically inside CatCut without re-running an installer.
+- 🌐 **Multi-Language.** English & Vietnamese ready out of the box, switchable anytime in Settings — more languages coming soon.
 
 <br />
 
@@ -78,7 +79,6 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - 📂 **Project templates.** Save any project layout (intros, titles, logos, color filters) as a reusable template for your next video.
 - 🎯 **AI Clipper.** Automatically pick the best moments by visuals or script to turn long videos into Shorts, highlights, and recaps.
 - 🧍 **Background removal & Chroma key.** Cut out people/objects and key green screens locally on your machine.
-- 🎤 **Voice isolation & audio cleanup.** Separate vocals from music or noise and clean up audio right on the timeline.
 - 🎙️ **Direct voiceover recording.** Record your own voice directly over the timeline while editing.
 - 🪄 **Enhance & Stabilize.** Sharpen soft footage and steady shaky shots.
 - 🎭 **Multi-speaker dialogue & batch TTS.** Assign different AI voices to multiple characters for podcasts or stories, or generate scripts in batches.
@@ -106,14 +106,14 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 ## Download
 
-Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.3.exe` · `129.15 MB`).
+Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.4.exe` · `129.53 MB`).
 
-- **SHA-256:** `d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98`
-- **VirusTotal:** ✅ [**View full scan report**](https://www.virustotal.com/gui/file/d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98)
+- **SHA-256:** `d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414`
+- **VirusTotal:** ✅ [**View full scan report**](https://www.virustotal.com/gui/file/d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414)
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Windows SmartScreen:** Because v1.0.3 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified on [VirusTotal](https://www.virustotal.com/gui/file/d1ae82eaa71914e34cafbf44afca19da89a3fe397cc5e559383ed5512b7abd98) with matching SHA-256 above).
+> **Windows SmartScreen:** Because v1.0.4 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified on [VirusTotal](https://www.virustotal.com/gui/file/d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414) with matching SHA-256 above).
 
 ## License
 
