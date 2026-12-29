@@ -33,11 +33,12 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - 🔒 **100% local & disk-friendly.** Projects, media, and offline AI models stay right on your PC, with automatic cache cleanup to keep your drive tidy.
 - 🛟 **Runs from 4 GB RAM.** Built for everyday laptops without a dedicated GPU, with one-click Proxy mode (for 4K videos and high-res images) and hardware acceleration on Intel / NVIDIA / AMD.
 - ✂️ **Multi-track, Multi-Timeline & Compound Clips.** Cut, trim, use **Select (`A`)**, **Split (`B`)**, **Select Left / Right (`[` / `]`)**, hold **`Ctrl + Drag`** to duplicate clips instantly, toggle **Main Track Magnet**, **Auto Snapping**, **Clip Linking** & **Preview Axis**, group tracks into **Compound Clips**, customize and save **drag-resizable layouts per project**, and mark any **In / Out range (`I`/`O`)** — with multiple timeline tabs in one project.
-- 🎤 **Vocal Isolation & Audio Enhancement.** Separate **Vocals** and **Background Music** directly on the timeline (with an option to keep the remaining track), plus one-click **Noise Reduction** and **Loudness Normalization**.
+- 🧍 **Offline AI Background Removal & Pro Chroma Key.** One-click offline **Auto Removal (AI)** powered by GPU acceleration, plus **Chroma Key** with live color picker, Gaussian edge feathering, spill suppression, and a **Manual Matte Brush** — works seamlessly with Freeze Frame (transparent PNG), Mirror, Rotate, Speed, Color Grading, and multi-layer stacks.
+- 🎤 **Vocal Isolation, Volume Keyframes & Audio Enhancement.** Separate **Vocals** and **Background Music** directly on the timeline (with an option to keep the remaining track), animate **Audio Volume Keyframes** with **Fade In / Out**, plus one-click **Noise Reduction** and **Loudness Normalization (custom LUFS)**.
 - 🎨 **Pro Color Grading & Color Masks.** Full **HSL** with live color eyedropper, **RGB/R/G/B Curves**, **Primary & Log Color Wheels**, **Color Adjustment Masks**, and multi-layer blend modes.
-- ✨ **Skin Smoothing & 700+ Effects.** Real-time **Skin Smoothing** right in the Video panel, plus 700+ video effects, color filters, transitions, stickers, transparent `.webm` overlays, and sound effects.
+- ✨ **Skin Smoothing & 700+ Effects.** Real-time **Skin Smoothing** & skin tone presets right in the Video panel, plus 700+ video effects, color filters, transitions, stickers, transparent `.webm` overlays, sound effects, and instant **bilingual (EN/VI) search**.
 - 🌀 **In, Out & Combo Animations.** Smooth animations for videos, Compound Clips, images, titles, and stickers — hover any card to preview immediately.
-- 🎞️ **Keyframes.** Animate position, scale, rotation, opacity, color, and volume smoothly over time across videos, images, and text.
+- 🎞️ **Keyframes & Full Frame Rates (`24 / 25 / 30 / 50 / 60 fps`).** Animate position, scale, rotation, opacity, color, and audio volume smoothly over time, with full project FPS control and one-click Player **Preview Quality (`Original / High / Low`)**.
 - 🏃 **Speed, Reverse & Freeze Frames.** Adjust playback speed, reverse clips, and freeze any moment in one click.
 - 📝 **Titles, Live Windows Fonts & Text Effects.** 100+ text styles, outlines, shadows, backgrounds, text animations, automatic **Windows System Fonts** detection (picks up newly installed fonts right away without restarting), and full Vietnamese & English font support.
 - 🗣️ **Text-to-Speech.** 3,600+ AI voices in Vietnamese, English, Chinese, and many other languages — both online and offline, with new voices delivered automatically.
@@ -78,7 +79,11 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - ☁️ **Google Drive cloud sync.** Optional account login to back up and sync projects directly to your own Google Drive.
 - 📂 **Project templates.** Save any project layout (intros, titles, logos, color filters) as a reusable template for your next video.
 - 🎯 **AI Clipper.** Automatically pick the best moments by visuals or script to turn long videos into Shorts, highlights, and recaps.
-- 🧍 **Background removal & Chroma key.** Cut out people/objects and key green screens locally on your machine.
+- 🧑‍🎨 **Head / Face-Only Cutout & Custom Object Removal.** One-click head and face isolation (remove body & background) plus click-to-select custom object tracking.
+- 📐 **Corner Pin, Perspective & Text Warp.** Pin text, images, and PiP videos cleanly onto tilted signs or screens with 4-corner perspective and mesh warp.
+- 🌈 **`.cube` LUTs, HDR Tone Mapping & Custom Resolution.** Import camera `.cube` LUTs, handle Log/HDR footage accurately, and set custom project dimensions (`W × H`).
+- 🎵 **Audio Visualizer.** Live reactive frequency bars and waveforms synced to music or vocals.
+- 🖥️ **Dual-Monitor Pop-Out Player.** Detach the Player into a separate window for full-screen preview on a second screen.
 - 🎙️ **Direct voiceover recording.** Record your own voice directly over the timeline while editing.
 - 🪄 **Enhance & Stabilize.** Sharpen soft footage and steady shaky shots.
 - 🎭 **Multi-speaker dialogue & batch TTS.** Assign different AI voices to multiple characters for podcasts or stories, or generate scripts in batches.
@@ -106,14 +111,14 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 ## Download
 
-Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.4.exe` · `129.53 MB`).
+Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.5.exe` · `129.64 MB`).
 
-- **SHA-256:** `d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414`
-- **VirusTotal:** ✅ [**View full scan report**](https://www.virustotal.com/gui/file/d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414)
+- **SHA-256:** `5a892493f3d5b95028f548478b71d9f9730b47ff1c9d3495b8017fdf996d23ac`
+- **VirusTotal:** ✅ [**View full scan report**](https://www.virustotal.com/gui/file/5a892493f3d5b95028f548478b71d9f9730b47ff1c9d3495b8017fdf996d23ac)
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Windows SmartScreen:** Because v1.0.4 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified on [VirusTotal](https://www.virustotal.com/gui/file/d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414) with matching SHA-256 above).
+> **Windows SmartScreen:** Because v1.0.5 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified on [VirusTotal](https://www.virustotal.com/gui/file/5a892493f3d5b95028f548478b71d9f9730b47ff1c9d3495b8017fdf996d23ac) with matching SHA-256 above).
 
 ## License
 
