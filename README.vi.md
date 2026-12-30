@@ -33,11 +33,12 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 - 🔒 **100% cục bộ & gọn nhẹ ổ đĩa.** Dự án, video và các mô hình AI ngoại tuyến đều lưu ngay trên máy, kèm cơ chế tự động dọn bộ nhớ đệm thông minh giúp không bị đầy ổ C.
 - 🛟 **Chạy mượt từ RAM 4 GB.** Hoạt động tốt trên laptop không cần card rời, có sẵn chế độ xem nhẹ (Proxy một chạm cho video 4K & ảnh độ phân giải cao) và tăng tốc phần cứng trên Intel / NVIDIA / AMD.
 - ✂️ **Đa lớp, Đa Dòng thời gian & Clip ghép.** Cắt tỉa nhanh với **Chọn (`A`)**, **Tách (`B`)**, **Chọn clip về bên trái / phải (`[` / `]`)**, giữ **`Ctrl + kéo`** để nhân bản clip tức thì; đầy đủ **Hút rãnh chính**, **Tự động bám dính**, **Liên kết clip** & **Xem trước theo trỏ chuột**; gộp **Clip ghép**, tùy chỉnh và lưu **bố cục kéo thả riêng theo từng dự án** và chọn vùng **Vào / Ra (`I`/`O`)** — hỗ trợ nhiều tab dòng thời gian trong cùng một dự án.
-- 🎤 **Tách giọng nói, Nhạc nền & Nâng cấp âm thanh.** Tách riêng **Giọng nói** hoặc **Nhạc nền** ngay trên dòng thời gian (kèm tùy chọn giữ lại phần âm thanh còn lại), cùng **Giảm nhiễu** và **Chuẩn hóa độ lớn** âm thanh một chạm.
+- 🧍 **Xóa nền tự động (AI) ngoại tuyến & Phông xanh chuyên sâu.** Tách nền người/chủ thể 1 chạm chạy AI ngay trên máy tăng tốc GPU, cùng công cụ **Phông xanh (Chroma Key)** chấm màu trực tiếp, làm mờ viền Gaussian, khử ám màu và **cọ chỉnh tay** — tương thích mượt với Đóng băng (PNG trong suốt), Lật gương, Xoay, Tốc độ, Chỉnh màu và chồng nhiều lớp tách nền.
+- 🎤 **Tách giọng nói, Keyframe âm lượng & Nâng cấp âm thanh.** Tách riêng **Giọng nói** hoặc **Nhạc nền** ngay trên dòng thời gian (kèm tùy chọn giữ lại phần âm thanh còn lại), hỗ trợ **Keyframe âm lượng** + **Rõ dần / Mờ dần**, cùng **Giảm nhiễu** và **Chuẩn hóa độ lớn (tùy chỉnh LUFS)** một chạm.
 - 🎨 **Chỉnh màu chuyên sâu & Mặt nạ màu.** Đầy đủ **HSL** kèm bút chấm màu trực tiếp, **Đường cong màu (RGB/R/G/B)**, **Vòng màu (Color & Log Wheels)**, **Mặt nạ điều chỉnh màu** và hòa trộn nhiều lớp.
-- ✨ **Làm mịn da & hơn 700 hiệu ứng.** **Làm mịn da** thời gian thực ngay trong bảng Video, cùng hơn 700 hiệu ứng, bộ lọc, chuyển cảnh, nhãn dán, video lớp phủ nền trong suốt `.webm` và âm thanh.
+- ✨ **Làm mịn da & hơn 700 hiệu ứng.** **Làm mịn da** kèm chỉnh tông màu da thời gian thực ngay trong bảng Video, cùng hơn 700 hiệu ứng, bộ lọc, chuyển cảnh, nhãn dán, video lớp phủ nền trong suốt `.webm`, âm thanh và **tìm kiếm song ngữ Việt / Anh tức thì**.
 - 🌀 **Hoạt ảnh Vào, Ra & Kết hợp.** Đầy đủ hiệu ứng động cho video, Clip ghép, ảnh, chữ và nhãn dán — di chuột xem trước ngay trên từng thẻ.
-- 🎞️ **Keyframe.** Tạo chuyển động mượt theo thời gian cho vị trí, thu phóng, xoay, độ mờ, màu sắc và âm lượng trên video, ảnh và chữ.
+- 🎞️ **Keyframe & đủ 5 tốc độ khung hình (`24 / 25 / 30 / 50 / 60 fps`).** Tạo chuyển động mượt theo thời gian cho vị trí, thu phóng, xoay, độ mờ, màu sắc và âm lượng; tùy chọn FPS dự án đồng bộ dòng thời gian & xuất video, kèm nút chọn nhanh **Chất lượng xem trước (`Gốc / Cao / Thấp`)**.
 - 🏃 **Tốc độ, Đảo ngược & Đóng băng.** Tăng/giảm tốc độ, tua ngược video và đóng băng bất kỳ khoảnh khắc nào chỉ với một nhấp.
 - 📝 **Chữ, Font Windows tự cập nhật & Kiểu chữ nghệ thuật.** Hơn 100 mẫu chữ, viền, đổ bóng, nền chữ, hoạt ảnh chữ; tự động nhận toàn bộ **Phông chữ cài sẵn trên Windows** (cài thêm font mới là hiện ngay không cần mở lại app) cùng kho font CatCut Tiếng Việt phong phú.
 - 🗣️ **Chuyển văn bản thành giọng nói.** Hơn 3.600 giọng đọc AI Tiếng Việt, Tiếng Anh, Tiếng Trung và nhiều ngôn ngữ khác (cả trực tuyến lẫn ngoại tuyến), tự cập nhật thêm giọng mới ngay trong ứng dụng.
@@ -78,7 +79,11 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 - ☁️ **Đồng bộ Google Drive.** Đăng nhập tài khoản (tùy chọn) để sao lưu và đồng bộ dự án trực tiếp lên Google Drive cá nhân của bạn.
 - 📂 **Mẫu dự án cá nhân.** Lưu bố cục dự án (intro, khung chữ, logo, bộ lọc màu...) thành mẫu để dùng lại nhanh cho các video sau.
 - 🎯 **Cắt clip bằng AI (AI Clipper).** Tự chọn những cảnh hay nhất theo hình ảnh hoặc kịch bản để dựng nhanh video ngắn và bản tóm tắt từ video dài.
-- 🧍 **Xóa nền AI & tách phông xanh.** Tách người/vật thể và phông xanh trực tiếp trên máy.
+- 🧑‍🎨 **Tách riêng Đầu / Khuôn mặt & Chọn chủ thể tùy chỉnh.** Chế độ 1 chạm chỉ giữ lại khuôn mặt/đầu (xóa thân & nền) và chấm điểm tách bất kỳ vật thể nào theo chuyển động.
+- 📐 **Ghim 4 góc, Phối cảnh & Uốn lưới (Warp).** Kéo ghim chữ, ảnh hoặc video PiP bám chuẩn lên bảng biển, màn hình nghiêng với phối cảnh 4 góc và uốn lưới cong.
+- 🌈 **Nhập LUT `.cube`, HDR Tone Mapping & Độ phân giải tùy chỉnh.** Nhập bộ màu `.cube` theo từng hãng máy quay, xử lý cảnh Log/HDR chuẩn màu và đặt kích thước dự án tự do (`Rộng × Cao`).
+- 🎵 **Sóng âm nhảy theo nhạc (Audio Visualizer).** Tạo thanh sóng âm và nhịp tần số chuyển động trực tiếp theo nhạc nền hoặc lời thoại.
+- 🖥️ **Tách Trình phát cho 2 màn hình.** Kéo tách khung xem trước ra cửa sổ riêng để chiếu toàn màn hình trên màn hình phụ.
 - 🎙️ **Thu âm thuyết minh trực tiếp.** Ghi âm giọng nói đè trực tiếp lên video ngay trên dòng thời gian.
 - 🪄 **Làm nét & chống rung video.** Cải thiện cảnh quay mờ và ổn định video bị rung.
 - 🎭 **Chế độ đa giọng & tạo hàng loạt.** Gán giọng đọc riêng cho từng nhân vật trong hội thoại, podcast, truyện nhiều vai hoặc tạo giọng hàng loạt cùng lúc.
@@ -106,14 +111,14 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 
 ## Tải về
 
-Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.4.exe` · `129.53 MB`).
+Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.5.exe` · `129.64 MB`).
 
-- **Mã kiểm tra SHA-256:** `d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414`
-- **Kiểm tra VirusTotal:** ✅ [**Xem kết quả quét trực tiếp**](https://www.virustotal.com/gui/file/d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414)
+- **Mã kiểm tra SHA-256:** `5a892493f3d5b95028f548478b71d9f9730b47ff1c9d3495b8017fdf996d23ac`
+- **Kiểm tra VirusTotal:** ✅ [**Xem kết quả quét trực tiếp**](https://www.virustotal.com/gui/file/5a892493f3d5b95028f548478b71d9f9730b47ff1c9d3495b8017fdf996d23ac)
 - **Nền tảng:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Cảnh báo màn hình xanh Windows SmartScreen:** Do bản v1.0.4 chưa có chứng chỉ ký số trả phí, Windows có thể hiện bảng *"Windows protected your PC"* ở lần cài đầu tiên. Bạn nhấn **More info** (*Thông tin thêm*) › **Run anyway** (*Vẫn chạy*) để tiếp tục cài (bộ cài đã quét trực tiếp trên [VirusTotal](https://www.virustotal.com/gui/file/d05d2334268193b19703783d3abf21480e0e316f56d8473037a062c368141414), khớp đúng mã SHA-256 ở trên).
+> **Cảnh báo màn hình xanh Windows SmartScreen:** Do bản v1.0.5 chưa có chứng chỉ ký số trả phí, Windows có thể hiện bảng *"Windows protected your PC"* ở lần cài đầu tiên. Bạn nhấn **More info** (*Thông tin thêm*) › **Run anyway** (*Vẫn chạy*) để tiếp tục cài (bộ cài đã quét trực tiếp trên [VirusTotal](https://www.virustotal.com/gui/file/5a892493f3d5b95028f548478b71d9f9730b47ff1c9d3495b8017fdf996d23ac), khớp đúng mã SHA-256 ở trên).
 
 ## Bản quyền
 
